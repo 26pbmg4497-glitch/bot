@@ -14,7 +14,7 @@ from aiogram.types import (
 )
 
 # Токен вашего бота (получить у @BotFather)
-BOT_TOKEN = "YOUR_TELEGRAM_BOT_TOKEN"
+BOT_TOKEN = "8622206938:AAH93p9tQW9evujjRxK0jDpTIy109kkh3zY"
 
 # Инициализация
 bot = Bot(token=BOT_TOKEN)
